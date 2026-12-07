@@ -1,0 +1,27 @@
+name: Update GitHub Statistics
+
+on:
+  schedule:
+    - cron: '0 3 * * *'
+  workflow_dispatch:
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Generate statistics
+        uses: cicirello/user-statistician@v1
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          colors: dark-dimmed
+          custom-title: Milton Flusk | GitHub Statistics
+          image-file: images/userstats.svg
+          commit-message: Update GitHub statistics
