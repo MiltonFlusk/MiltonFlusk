@@ -49,16 +49,18 @@ A Python-based analytics project that extracts and analyses driver performance s
 - Built an interactive dashboard for driver comparisons, rankings and performance analysis.
 - Included CSV and Excel export functionality.
 
-### [Employment Equity Analytics](https://github.com/MiltonFlusk/employment-equity-analytics)
+### Employment Equity Analytics
 **Python | Pandas | Power BI | DAX**
 
-An analytical project examining employment equity trends across South African employers from 2013 to 2024.
+Analysed South African employment equity data covering 500 employers from 2013 to 2024, comprising 42,000 records across seven occupational levels.
 
-- Prepared and validated a dataset covering 500 employers and 42,000 records.
-- Examined workforce composition across demographic groups and occupational levels.
-- Developed Power BI reports to explore representation and employment trends.
-- Created DAX measures to support workforce and demographic analysis.
-- Performed data-quality checks to assess consistency and reliability.
+- Prepared, cleaned and validated workforce data using Python and Pandas.
+- Developed a multi-page Power BI report with interactive visualisations.
+- Created DAX measures to examine workforce size, female representation and demographic composition.
+- Analysed workforce distribution across demographic groups, occupational levels, industries and employers.
+- Applied data-quality checks to assess record completeness, consistency and workforce totals.
+
+**Power BI report:** [`Employment_Equity_Analytics_Final.pbix`](https://github.com/MiltonFlusk/employment-equity-analytics/blob/main/dashboard/power_bi/Employment_Equity_Analytics_Final.pbix)
 
 ### [Nedbank Data Engineering Challenge](https://github.com/MiltonFlusk/novation-data-engineering-challenge)
 **Python | PySpark | Apache Spark | Delta Lake | Docker**
