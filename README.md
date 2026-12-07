@@ -114,11 +114,11 @@ A data engineering challenge focused on building a structured data pipeline usin
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=MiltonFlusk&show_icons=true&hide_border=true&theme=transparent&rank_icon=github)
+<img src="./images/userstats.svg" alt="GitHub Statistics" width="600">
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MiltonFlusk&layout=compact&hide_border=true&theme=transparent)
+<br><br>
 
-![GitHub Streak](https://streak-stats.demolab.com?user=MiltonFlusk&hide_border=true&theme=transparent)
+<img src="https://streak-stats.demolab.com?user=MiltonFlusk&hide_border=true&theme=transparent" alt="GitHub Contribution Streak">
 
 </div>
 
