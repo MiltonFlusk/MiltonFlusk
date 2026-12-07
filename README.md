@@ -1,90 +1,93 @@
 # Milton Flusk
 ### Quantitative Analyst | Data Analytics | Operations Research
 
-BCom Quantitative Management graduate from the University of South Africa (UNISA), interested in applying quantitative methods, analytical reasoning and programming to business, financial and operational problems.
+I'm a BCom Quantitative Management graduate from the University of South Africa (UNISA), interested in applying quantitative methods, programming and analytical reasoning to practical business and operational problems.
 
-My work combines quantitative modelling, data analysis and practical programming. I enjoy transforming raw data into structured information, investigating patterns and developing analytical solutions that support better decision-making.
-
-I am particularly interested in the intersection of **quantitative finance, data analytics, operations research and technology**.
+My work focuses on transforming data into useful insights through data analysis, visualisation, process automation and quantitative problem-solving. I'm particularly interested in the intersection of analytics, technology and quantitative finance.
 
 ---
 
 ## Technical Skills
 
-| Area | Technologies and Methods |
-|---|---|
-| Programming & Data | Python, Pandas, NumPy, SQL (MySQL) |
-| Data Engineering | PySpark, Apache Spark, ETL, Delta Lake |
-| Business Intelligence | Power BI, DAX, Excel |
-| Quantitative Methods | Operations Research, Optimisation, Simulation, Statistical Modelling |
-| Development Tools | Git, GitHub, Docker, VS Code |
+**Programming & Data Analysis**
+- Python
+- Pandas and NumPy
+- SQL (MySQL)
+- PySpark
+
+**Business Intelligence & Visualisation**
+- Microsoft Power BI
+- DAX
+- Microsoft Excel
+- Plotly and Streamlit
+
+**Data Engineering & Tools**
+- Apache Spark
+- Delta Lake
+- Docker
+- Git and GitHub
+
+**Analytical Interests**
+- Quantitative analysis
+- Operations research
+- Mathematical optimisation
+- Statistical modelling
+- Data quality and validation
 
 ---
 
-## Selected Projects
+## Featured Projects
 
-### F1 Clash Analytics
-**Python · OpenCV · Tesseract OCR · Pandas · Streamlit · Plotly**
+### [F1 Clash Analytics](https://github.com/MiltonFlusk/F1-Clash-Analytics)
+**Python | OCR | Pandas | Streamlit | Plotly**
 
-An independent analytical project that transforms mobile-game screenshots into structured driver-performance data.
+A Python-based analytics project that extracts and analyses driver performance statistics from F1 Clash screenshots.
 
-- Developed an OCR-based extraction workflow using image processing and text recognition.
-- Implemented numerical validation, reconciliation and manual verification.
-- Developed weighted driver-performance calculations.
+- Developed an OCR workflow to extract driver statistics from screenshots.
+- Applied image processing techniques to identify changes in driver attributes.
+- Implemented data validation and manual verification for uncertain OCR results.
 - Built an interactive dashboard for driver comparisons, rankings and performance analysis.
+- Included CSV and Excel export functionality.
 
-[View Repository](https://github.com/MiltonFlusk/F1-Clash-Analytics)
+### [Employment Equity Analytics](https://github.com/MiltonFlusk/employment-equity-analytics)
+**Python | Pandas | Power BI | DAX**
 
-### Employment Equity Analytics
-**Python · Pandas · Power BI · DAX**
+An analytical project examining employment equity trends across South African employers from 2013 to 2024.
 
-An analytical exercise examining employment equity trends across 500 South African employers over 12 reporting years (2013–2024).
+- Prepared and validated a dataset covering 500 employers and 42,000 records.
+- Examined workforce composition across demographic groups and occupational levels.
+- Developed Power BI reports to explore representation and employment trends.
+- Created DAX measures to support workforce and demographic analysis.
+- Performed data-quality checks to assess consistency and reliability.
 
-- Prepared and validated structured workforce datasets.
-- Investigated demographic representation and occupational distribution.
-- Developed an interactive Power BI dashboard.
-- Implemented data-quality checks to assess dataset completeness and consistency.
+### [Nedbank Data Engineering Challenge](https://github.com/MiltonFlusk/novation-data-engineering-challenge)
+**Python | PySpark | Apache Spark | Delta Lake | Docker**
 
-[View Repository](https://github.com/MiltonFlusk/employment-equity-analytics)
+A data engineering challenge exploring a structured data pipeline architecture.
 
-### Nedbank Data Engineering Challenge
-**Python · PySpark · Apache Spark · Delta Lake · Docker**
-
-A data engineering challenge focused on building a structured ETL pipeline using a Bronze, Silver and Gold architecture.
-
-- Worked with data ingestion and transformation workflows.
-- Implemented data standardisation, deduplication and quality validation.
-- Developed structured outputs for downstream analytical use.
-- Explored data integrity and validation requirements.
-
-[View Repository](https://github.com/MiltonFlusk/novation-data-engineering-challenge)
+- Worked with a Bronze, Silver and Gold data-layer approach.
+- Explored data ingestion, transformation and provisioning using PySpark.
+- Worked with Delta Lake as part of the pipeline architecture.
+- Incorporated data-quality reporting into the project structure.
 
 ---
 
-## Academic Background
+## Education
 
-**Bachelor of Commerce in Quantitative Management**  
+**BCom Quantitative Management**  
 University of South Africa (UNISA) | 2026
-
-Relevant areas of study:
-- Operations Research
-- Linear and Nonlinear Programming
-- Quantitative Modelling
-- Simulation
-- Statistical Distribution Theory
-- Resource Optimisation
 
 ---
 
 ## Beyond the Numbers
 
-I also have experience in mathematics and physical sciences tutoring, where I developed the ability to communicate complex concepts, analyse performance and approach problems systematically.
+My experience in mathematics tutoring has strengthened my ability to break down complex problems, communicate technical concepts and adapt my approach to different audiences.
 
-I value continuous learning, practical application and building a strong foundation in quantitative and analytical disciplines.
+I value continuous learning, practical problem-solving and developing solutions that have real-world applications.
 
 ---
 
-**Connect with me**
+## Connect
 
 - [LinkedIn](https://www.linkedin.com/in/milton-flusk/)
 - [Portfolio](https://miltonflusk.com)
